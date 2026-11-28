@@ -31,7 +31,7 @@ const PORTFOLIO_PROJECTS = [
       {
         "id": "1249077069",
         "title": "عزوم رجالها",
-        "thumbnail": "assets/films/1249077069.jpg",
+        "thumbnail": "https://i.vimeocdn.com/video/2231619441-f669014d89cd48becdf9a92143341d0dee9ad463bffeacc79f2407987f17486e-d?f=webp&region=us",
         "duration": 248,
         "ar": "عزوم رجالها"
       }
@@ -84,6 +84,76 @@ const PORTFOLIO_PROJECTS = [
     "directorAr": "Abdulrahman Elsingergy",
     "agencyAr": null,
     "source": "https://vimeo.com/1232600237"
+  },
+  {
+    "slug": "athar-awards-2026",
+    "brand": "ATHAR FESTIVAL",
+    "brandAr": "مهرجان أثر",
+    "title": "Nothing Stays the Same After Athar",
+    "titleAr": "ما يبقى شيء على حاله بعد أثر",
+    "year": "Festival campaign · 2026",
+    "yearAr": "حملة المهرجان · 2026",
+    "role": "Creative Development & Voiceover Scriptwriting",
+    "roleAr": "التطوير الإبداعي وكتابة نص التعليق الصوتي",
+    "client": "Athar Festival of Creativity",
+    "clientAr": "مهرجان أثر للإبداع",
+    "production": "Whizz Film",
+    "productionAr": "Whizz Film",
+    "director": null,
+    "directorAr": null,
+    "agency": null,
+    "agencyAr": null,
+    "about": "A humorous campaign for Athar Festival of Creativity exploring the difference an Athar Award can make through everyday situations in the creative industry.",
+    "aboutAr": "حملة كوميدية لمهرجان أثر للإبداع تستكشف الأثر الذي يمكن أن تصنعه جائزة أثر من خلال مواقف يومية في الوسط الإبداعي.",
+    "contribution": "I contributed to creative development and wrote the voiceover script, shaping the narrative, humor and tone.",
+    "contributionAr": "ساهمت في التطوير الإبداعي للحملة وكتبت نص التعليق الصوتي، من بناء السرد إلى صياغة النبرة الكوميدية.",
+    "bullets": [],
+    "bulletsAr": [],
+    "source": null,
+    "videos": [
+      {
+        "id": "1250878092",
+        "title": "Nothing Stays the Same After Athar",
+        "ar": "ما يبقى شيء على حاله بعد أثر",
+        "thumbnail": "https://i.vimeocdn.com/video/2231619935-7ec1e85a760059d295e0dd67be5a9f0fa648aed68ec81c5325203dd23046b8e2-d?f=webp&region=us",
+        "duration": 45
+      }
+    ]
+  },
+  {
+    "slug": "athar-pass-2026",
+    "brand": "ATHAR FESTIVAL",
+    "brandAr": "مهرجان أثر",
+    "title": "Every pass unlocks the door to a unique story",
+    "titleAr": "كل تذكرة تفتح باب حكاية مختلفة",
+    "year": "Festival campaign · 2026",
+    "yearAr": "حملة المهرجان · 2026",
+    "role": "Creative Development & Voiceover Scriptwriting",
+    "roleAr": "التطوير الإبداعي وكتابة نص التعليق الصوتي",
+    "client": "Athar Festival of Creativity",
+    "clientAr": "مهرجان أثر للإبداع",
+    "production": "Whizz Film",
+    "productionAr": "Whizz Film",
+    "director": null,
+    "directorAr": null,
+    "agency": null,
+    "agencyAr": null,
+    "about": "A festival campaign built on the idea that one pass can open the door to stories, connections and creative opportunities.",
+    "aboutAr": "حملة لمهرجان أثر للإبداع تقوم على فكرة أن تذكرة واحدة تفتح الباب لحكايات وتجارب وفرص إبداعية مختلفة.",
+    "contribution": "I contributed to creative development and wrote the voiceover script around the different experiences that a single festival pass can unlock.",
+    "contributionAr": "ساهمت في تطوير الفكرة الإبداعية وكتبت نص التعليق الصوتي حول التجارب المختلفة التي تتيحها تذكرة المهرجان.",
+    "bullets": [],
+    "bulletsAr": [],
+    "source": null,
+    "videos": [
+      {
+        "id": "1250877402",
+        "title": "Every pass unlocks the door to a unique story",
+        "ar": "كل تذكرة تفتح باب حكاية مختلفة",
+        "thumbnail": "https://i.vimeocdn.com/video/2231619182-b82138220921ae0146eeb0f63a73f66196b4e8c336a839a4df46b765c7d23dc5-d?f=webp&region=us",
+        "duration": 30
+      }
+    ]
   },
   {
     "slug": "saudi-banks",

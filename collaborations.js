@@ -3,7 +3,7 @@ const COLLABORATIONS=[
  {ids:['sabic'],en:'SABIC',ar:'سابك',field:'Industrial storytelling',fieldAr:'السرد الصناعي'},
  {ids:['saudi-banks'],en:'Saudi Banks',ar:'البنوك السعودية',field:'Financial awareness',fieldAr:'التوعية المالية'},
  {ids:['lucid'],en:'Lucid Middle East',ar:'لوسيد الشرق الأوسط',field:'Automotive',fieldAr:'السيارات'},
- {ids:['athar','athar-cast'],en:'Athar Festival of Creativity',ar:'مهرجان أثر للإبداع',field:'Creative industry',fieldAr:'الصناعة الإبداعية'},
+ {ids:['athar-awards-2026','athar-pass-2026','athar','athar-cast'],en:'Athar Festival of Creativity',ar:'مهرجان أثر للإبداع',field:'Creative industry',fieldAr:'الصناعة الإبداعية'},
  {ids:['ataa'],en:'Ataa Educational',ar:'عطاء التعليمية',field:'Education',fieldAr:'التعليم'},
  {ids:['sidf'],en:'Saudi Industrial Development Fund',ar:'صندوق التنمية الصناعية السعودي',field:'Industry & development',fieldAr:'الصناعة والتنمية'},
  {ids:[],en:'The Podcast Truck',ar:'بودكاست ترك',field:'Editorial & interviews',fieldAr:'الإعداد والحوارات'}
